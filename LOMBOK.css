@@ -1,0 +1,331 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+
+
+}
+.section-1{
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+.section-1 img{
+  width: 1480px;
+  height: 710px;
+}
+.section-1 .center h1{
+  font-size: 100px;
+  position: absolute;
+  top: 50%;
+  left: 35%;
+  font-weight: bolder;
+  color: white;
+}
+.section-1 .center h2{
+  position: absolute;
+  top: 65%;
+  left: 40%;
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+}
+nav{
+  position: absolute;
+  top: 6%;
+  width: 1480px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 30px;
+}
+nav .nav1{
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+nav .nav1 h4{
+  font-size: 18px;
+  position: relative;
+}
+h4::after{
+    content: "";
+    height: 3px;
+    width: 0%;
+    background-color: rgb(14, 10, 10);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all ease 0.3s;
+}
+h4:hover::after{
+    width: 100%;
+}
+nav .nav1 h4:nth-child(3){
+  border: 2px solid white;
+  padding: 10px 20px;
+  cursor: pointer;
+  animation: none;
+}
+nav .nav1 h4:nth-child(3):hover{
+  background-color: rgb(6, 6, 6);
+  transition: all ease 0.3s;
+}
+.section-2{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(245, 245, 245, 0.485);
+  padding: 20px;
+
+}
+
+.section-2 h1{
+ text-align: center;
+ margin-top: 60px;
+ font-size: 80px;
+ position: relative;
+ cursor: pointer;
+}
+.card{
+  display: inline-block;
+  margin: 40px;
+  margin-left: 100px;
+  width: 320px;
+  height: 420px;
+  background-color: rgba(245, 245, 245, 0.249);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px black;
+}
+.section-2 .card img{
+  width: 320px;
+  height: 250px;
+}
+.section-2 .card p{
+  margin-top: 70px;
+  margin-left: 50px;
+}
+h1::after{
+    content: "";
+    height: 3px;
+    width: 0%;
+    background-color: rgb(71, 160, 233);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all ease 0.3s;
+}
+h1:hover::after{
+    width: 50%;
+}
+
+.section-3{
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+.section-3 img{
+  width: 800px;
+  height: 700px;
+}
+.section-3 .text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 800px;
+    margin-top: 80px;
+    font-size: 20px;
+  }
+.section-3 .heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: underline;
+    margin-left: 800px;
+    margin-top: -500px;
+    font-size: 30px;
+}
+.section-4{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(216, 209, 209, 0.463);
+  padding: 20px;
+  margin-top: 30px;
+ 
+}
+.information{
+  text-align: center;
+  width: 100%;
+  height: 400px;
+  background-color: rgba(245, 245, 245, 0.284);
+  padding: 30px;
+}
+.information h2{
+  font-size: 60px;
+  font-weight: 600;
+  margin-top: 70px;
+}
+.information h3{
+  font-size: 20px;
+  margin-left: 30px;
+  margin-top: 10px;
+}
+.information input{
+  padding: 20px 30px;
+  width: 250px;
+  height: 30px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+.information button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: aqua;
+  cursor: pointer;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+  font-size: 20px;
+  width: 150px;
+  height: 50px;
+  margin-left: 630px;
+  margin-top: 20px;
+}
+.information button:hover{
+    color: white;
+    border: 2px solid white;
+    background-color: black;
+}
+footer{
+    width: 100%;
+    background: gray;
+    color: #fff;
+    bottom: 0;
+    left: 0;
+    height: 200px;
+    position: absolute;
+    top: 380%;
+    padding: 20px;
+    
+}
+footer .icons{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 30px;
+  margin-top: 50px;
+  margin-left: 30px;
+  cursor: pointer;
+}
+
+footer .footer-text{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 50px;
+  margin-right: 20px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+
+@media (max-width:1440px){
+
+nav{
+    width:95%;
+    flex-direction:column;
+    gap:20px;
+}
+
+nav .nav1{
+    gap:20px;
+}
+
+.section-1 img{
+    width:100%;
+    height:500px;
+}
+
+.section-1 .center h1{
+    font-size:55px;
+    left:20%;
+}
+
+.section-1 .center h2{
+    font-size:20px;
+    left:18%;
+}
+
+.section-2{
+    height:auto;
+}
+
+.card{
+    display:block;
+    margin:30px auto;
+}
+
+.section-3{
+    height:auto;
+}
+
+.section-3 img{
+    width:100%;
+    height:auto;
+}
+
+.section-3 .heading{
+    margin:30px 0 20px 0;
+    text-align:center;
+}
+
+.section-3 .text{
+    margin:0;
+    text-align:center;
+    font-size:16px;
+}
+
+.section-4{
+    height:auto;
+}
+
+.information{
+    height:auto;
+}
+
+.information h2{
+    font-size:40px;
+}
+
+.information button{
+    margin:20px auto;
+}
+
+footer{
+    position:static;
+    height:auto;
+}
+
+footer .icons{
+    justify-content:center;
+    margin:20px 0;
+}
+
+footer .footer-text{
+    justify-content:center;
+    margin:20px 0;
+    flex-wrap:wrap;
+}
+
+}
+
+
