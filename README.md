@@ -2,6 +2,12 @@
 
 LOMBOK is a nature-inspired website designed around holistic health, wellness, and mindful living. It features a clean visual layout, beautiful nature imagery, article cards, an About section, and a newsletter subscription area.
 
+## 📸 Preview
+
+![Entomora Landing Page Preview](lombok-wellness-website.png)
+![Entomora Landing Page Preview](lombok-wellness-website-2.png)
+![Entomora Landing Page Preview](lombok-wellness-website-3.png)
+
 ## 🌐 Project Overview
 
 The LOMBOK website is a frontend web development project created using HTML5 and CSS3. The design focuses on simplicity, nature-inspired visuals, and an organized user interface to create a pleasant browsing experience.
@@ -26,30 +32,6 @@ The LOMBOK website is a frontend web development project created using HTML5 and
 - CSS Positioning
 - CSS Media Queries
 - Remix Icon
-
-## 📂 Project Structure
-
-```text
-lombok-wellness-website/
-│
-├── index.html
-├── LOMBOK.css
-└── README.md
-```
-
-## 🚀 How to Run the Project
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/lombok-wellness-website.git
-   ```
-
-2. Open the project folder.
-
-3. Open `index.html` in your browser.
-
-No additional installation is required.
 
 ## 🎯 Learning Objectives
 
